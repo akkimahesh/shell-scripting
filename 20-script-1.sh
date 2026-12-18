@@ -1,6 +1,6 @@
 #!/bin/bash
 
-NAME="Mahesh"
+# NAME="Mahesh"
 
 echo "My name is $NAME"
 echo "PID is :: $$"

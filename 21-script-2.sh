@@ -1,7 +1,6 @@
 #!/bin/bash
 
-# NAME="Varma"
-source ./20-script-1.sh
+NAME="Varma"
 
 echo "My name is $NAME"
 echo "PID is :: $$"
