@@ -5,4 +5,4 @@ NAME="Varma"
 echo "My name is $NAME"
 echo "PID is :: $$"
 
-sh ./20-script-1.sh
+# sh ./20-script-1.sh
