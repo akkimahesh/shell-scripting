@@ -1,8 +1,8 @@
 #!/bin/bash
 
-NAME="Mahesh"
+# NAME="Mahesh"
 
 echo "My name is $NAME"
 echo "PID is :: $$"
 
-sh ./21-script-2.sh
+source ./21-script-2.sh
